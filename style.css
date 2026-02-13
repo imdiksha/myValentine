@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap');
 
 body {
+ body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
   background: linear-gradient(to bottom, #ff758c, #ff7eb3);
@@ -85,6 +86,25 @@ button:hover {
   animation: floatUp 6s linear infinite;
 }
 
+  #screen2 {
+  overflow-y: auto;
+  max-height: 100vh;
+  padding-bottom: 80px; 
+}
+
+
+#screen2::-webkit-scrollbar {
+  width: 6px;
+}
+
+#screen2::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.5);
+  border-radius: 10px;
+}
+#screen2 button {
+  position: sticky;
+  bottom: 20px;
+}
 @keyframes floatUp {
   from { transform: translateY(0); opacity: 1; }
   to { transform: translateY(-110vh); opacity: 0; }
@@ -100,3 +120,4 @@ button:hover {
   50% { transform: translateY(-6px); }
   100% { transform: translateY(0); }
 }
+
