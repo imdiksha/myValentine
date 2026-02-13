@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Will You Be My Valentine 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop>
+    <source src="assets/music/bollywood-love.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="musicBtn" onclick="toggleMusic()">🔊 Play Music</button>
+
+  <!-- Floating Hearts -->
+  <div class="hearts"></div>
+
+  <!-- Screen 1 -->
+  <section class="screen active" id="screen1">
+    <h1>Hey Love ❤️</h1>
+    <p>I made something special for you…</p>
+    <button onclick="startExperience()">Continue 💌</button>
+  </section>
+
+  <!-- Screen 2 -->
+  <section class="screen" id="screen2">
+    <h2>Memory Lane 🥰</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h4>✨ The Beginning</h4>
+        <p>
+          The day we started talking, everything changed. The moment I first saw you, I felt an instant connection—as if I had known you for decades. I just wanted to talk to you, to be around you, and I fell in love with your company. You felt like that intelligent, comforting person every girl secretly dreams of. You changed the way I looked at boys, at life, at love. It felt like everything was being beautifully and perfectly planned by God.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4>😂 Our Chaos</h4>
+        <p>
+          I secretly love the way you roast me, the way you look at me for no reason at all. I love how we click a thousand pictures, how you notice and take care of even the smallest inconveniences. Eating together, traveling together—everything feels beautiful with you. I used to eat alone before, but it was never like this… it was never this warm, never this special, until you.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4>☀️ Your Smile</h4>
+        <p>
+          You are the one thing that fixes my worst days instantly. You feel like my sunshine, my calm night, my quiet moment of stargazing. I pray that God gives you infinite reasons to be happy and laugh your heart out, always.
+        </p>
+      </div>
+
+      <div class="card">
+        <h4>❤️ You</h4>
+        <p>
+          My calm. My comfort. My favourite person. My love. My forever. My life ❤️
+        </p>
+      </div>
+    </div>
+
+    <button onclick="nextScreen(3)">Next 💖</button>
+  </section>
+
+  <!-- Screen 3 -->
+  <section class="screen" id="screen3">
+    <h1>One Question 💘</h1>
+    <p>Will you be my Valentine?</p>
+
+    <div class="buttons">
+      <button class="yes" onclick="yesClicked()">YES 💖</button>
+      <button class="no" onmouseover="moveNo()">NO 🙈</button>
+    </div>
+  </section>
+
+  <!-- Screen 4 -->
+  <section class="screen" id="screen4">
+    <h1>YAYYYY!!! 🎉💖</h1>
+    <p>Tum saath ho… toh sab kuch khoobsurat hai 🥹</p>
+    <p>Happy Valentine’s Day ❤️</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
